@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Netflix Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">NETFLIX</div>
+
+        <div class="nav-actions">
+
+            <select id="language" aria-label="Language">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+            </select>
+
+            <button class="sign-in-btn" id="sign-in">
+                Sign In
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <h1 id="hero-title">
+                    Unlimited movies, TV shows and more
+                </h1>
+
+                <h3 id="hero-subtitle">
+                    Watch anywhere. Cancel anytime.
+                </h3>
+
+                <p id="hero-description">
+                    Ready to watch? Enter your email to get started.
+                </p>
+
+                <form id="email-form" class="email-form">
+
+                    <input
+                        type="email"
+                        id="email-input"
+                        placeholder="Email address"
+                        aria-label="Email address"
+                        required
+                    >
+
+                    <button type="submit" class="get-started-btn">
+                        Get Started &#8250;
+                    </button>
+
+                </form>
+
+                <p id="form-message" role="status"></p>
+
+            </div>
+
+        </section>
+
+        <!-- Trending Movies -->
+
+        <section class="trending">
+
+            <h2>Trending Now</h2>
+
+            <div id="movie-grid" class="movie-grid">
+                <!-- Movies generated using JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- Features -->
+
+        <section class="features">
+
+            <h2>More Reasons to Join</h2>
+
+            <div id="feature-grid" class="feature-grid">
+                <!-- Features generated using JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- FAQ Section -->
+
+        <section class="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div id="faq-container">
+                <!-- FAQs generated using JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>Questions? Visit the Netflix Help Centre.</p>
+
+        <div class="footer-grid">
+
+            <a href="https://help.netflix.com/">FAQ</a>
+            <a href="https://help.netflix.com/">Help Centre</a>
+            <a href="https://www.netflix.com/">Netflix</a>
+            <a href="https://media.netflix.com/">Media Centre</a>
+            <a href="https://jobs.netflix.com/">Jobs</a>
+            <a href="https://fast.com/">Speed Test</a>
+
+        </div>
+
+        <p>Netflix Clone — Educational Project</p>
+
+        <p class="disclaimer">
+            Unofficial demonstration. No subscriptions,
+            authentication or video streaming are provided.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
