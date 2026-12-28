@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #202124;
+}
+
+header {
+    padding: 15px 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #202124;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav button {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.logo {
+    margin-bottom: 25px;
+}
+
+.search-container {
+    width: 90%;
+    max-width: 584px;
+}
+
+#search-input {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #dfe1e5;
+    border-radius: 30px;
+    padding: 0 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+#search-input:hover,
+#search-input:focus {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.buttons button {
+    background-color: #f8f9fa;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #3c4043;
+}
+
+.buttons button:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background-color: #f2f2f2;
+    color: #70757a;
+    font-size: 14px;
+}
+
+footer p {
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px 30px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #70757a;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+/* Responsive design */
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    nav button {
+        padding: 8px 18px;
+    }
+
+    main {
+        padding-top: 70px;
+    }
+
+    .logo img {
+        width: 200px;
+    }
+
+    .search-container {
+        width: 92%;
+    }
+
+    #search-input {
+        height: 42px;
+        font-size: 14px;
+    }
+
+    .buttons {
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .buttons button {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    footer p {
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
+    }
+}
